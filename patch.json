@@ -1,0 +1,2633 @@
+{
+  "project": "8PM Party Golf",
+  "version": "0.4",
+  "format": "IPS",
+  "build_id": "EC24DE9830E0AA4C81A70CC62A8FF0F100000000000000000000000000000000",
+  "file_offset_bias": 256,
+  "patch_sha256": "200df6dd151440d1743a84ed94455560abe5d214f0896623875d16006ee7bcda",
+  "archive": "8PM-Party-Golf-v0.4.zip",
+  "mod_folder": "Party Golf Auto8 Joy-Con",
+  "qr_layout": "Party-Golf-Auto8-JoyCon-controller.html",
+  "records": [
+    {
+      "address": "0x004176F4",
+      "replacement": "0x528002A1",
+      "description": "DpadUp (Square) -> Action3 / Y"
+    },
+    {
+      "address": "0x00417714",
+      "replacement": "0x52800281",
+      "description": "DpadDown (Cross) -> Action2 / A"
+    },
+    {
+      "address": "0x00417734",
+      "replacement": "0x52800261",
+      "description": "DpadLeft (Circle) -> Action1 / B"
+    },
+    {
+      "address": "0x00417754",
+      "replacement": "0x528002C1",
+      "description": "DpadRight (Triangle) -> Action4 / X"
+    },
+    {
+      "address": "0x00417BA0",
+      "replacement": "0x52800101",
+      "description": "Device array: 8"
+    },
+    {
+      "address": "0x00417C60",
+      "replacement": "0xF10022BF",
+      "description": "State initialization loop: 8"
+    },
+    {
+      "address": "0x00417C94",
+      "replacement": "0x52800101",
+      "description": "Register individual Joy-Con L style"
+    },
+    {
+      "address": "0x00417D9C",
+      "replacement": "0xF100229F",
+      "description": "Device creation loop: 8"
+    },
+    {
+      "address": "0x00418028",
+      "replacement": "0xF100229F",
+      "description": "Device update loop: 8"
+    },
+    {
+      "address": "0x0041825C",
+      "replacement": "0x52800114",
+      "description": "Static state and ID arrays: 8"
+    },
+    {
+      "address": "0x00418290",
+      "replacement": "0xAA0003F3",
+      "description": "Preserve new ID array"
+    },
+    {
+      "address": "0x00418294",
+      "replacement": "0x52800008",
+      "description": "ID iterator starts at zero"
+    },
+    {
+      "address": "0x00418298",
+      "replacement": "0x91008269",
+      "description": "Address first managed array element"
+    },
+    {
+      "address": "0x0041829C",
+      "replacement": "0xB8004528",
+      "description": "Write ID and advance address"
+    },
+    {
+      "address": "0x004182A0",
+      "replacement": "0x11000508",
+      "description": "Increment Npad ID"
+    },
+    {
+      "address": "0x004182A4",
+      "replacement": "0x7100211F",
+      "description": "Stop at eight IDs"
+    },
+    {
+      "address": "0x004182A8",
+      "replacement": "0x54FFFFA1",
+      "description": "Repeat for remaining IDs"
+    },
+    {
+      "address": "0x004182AC",
+      "replacement": "0xD503201F",
+      "description": "Remove original initializer"
+    },
+    {
+      "address": "0x005E7994",
+      "replacement": "0x9409310A",
+      "description": "Any-player TrialLeaderboard::Update action 120"
+    },
+    {
+      "address": "0x005E7A00",
+      "replacement": "0x940930F9",
+      "description": "Any-player TrialLeaderboard::Update action 121"
+    },
+    {
+      "address": "0x005E7A6C",
+      "replacement": "0x940930E8",
+      "description": "Any-player TrialLeaderboard::Update action 140"
+    },
+    {
+      "address": "0x005EB944",
+      "replacement": "0x9409213C",
+      "description": "Any-player TrialsScoreboard::Update action 145"
+    },
+    {
+      "address": "0x005EBA90",
+      "replacement": "0x940920F3",
+      "description": "Any-player TrialsScoreboard::Update action 135"
+    },
+    {
+      "address": "0x005F0A90",
+      "replacement": "0x94090CFD",
+      "description": "Any-player TrialStatsUI::Update action 117"
+    },
+    {
+      "address": "0x005F0B3C",
+      "replacement": "0x94090CDC",
+      "description": "Any-player TrialStatsUI::Update action 118"
+    },
+    {
+      "address": "0x005F1F90",
+      "replacement": "0x940907BD",
+      "description": "Any-player TrialsUI::Update action 117"
+    },
+    {
+      "address": "0x005F1FF8",
+      "replacement": "0x940907AD",
+      "description": "Any-player TrialsUI::Update action 118"
+    },
+    {
+      "address": "0x005F42C0",
+      "replacement": "0x9408FF05",
+      "description": "Any-player TutorialScreen::Update action 113"
+    },
+    {
+      "address": "0x006D6A8C",
+      "replacement": "0x14057629",
+      "description": "Auto-trigger native toggle after menu initialization"
+    },
+    {
+      "address": "0x006D6B0C",
+      "replacement": "0x940574FC",
+      "description": "Any-player GameController::Update action 133"
+    },
+    {
+      "address": "0x006D6B9C",
+      "replacement": "0x140575F8",
+      "description": "Idempotent native toggle"
+    },
+    {
+      "address": "0x006D6CB0",
+      "replacement": "0x1400009A",
+      "description": "Skip eight-player confirmation dialog"
+    },
+    {
+      "address": "0x006D6F2C",
+      "replacement": "0x940573FE",
+      "description": "Any-player GameController::Update action 134"
+    },
+    {
+      "address": "0x006D6F5C",
+      "replacement": "0x940573FC",
+      "description": "Any-player GameController::Update action 136"
+    },
+    {
+      "address": "0x006D7014",
+      "replacement": "0x94057392",
+      "description": "Any-player GameController::Update action 135"
+    },
+    {
+      "address": "0x006D70E0",
+      "replacement": "0x9405737D",
+      "description": "Any-player GameController::Update action 113"
+    },
+    {
+      "address": "0x006DDEA4",
+      "replacement": "0x94055834",
+      "description": "Any-player <StartNewRoundOrEndMatchIn>c__Iterator7::MoveNext action 113"
+    },
+    {
+      "address": "0x006DDF20",
+      "replacement": "0x94055815",
+      "description": "Any-player <StartNewRoundOrEndMatchIn>c__Iterator7::MoveNext action 113"
+    },
+    {
+      "address": "0x006E1D60",
+      "replacement": "0x94054849",
+      "description": "Any-player GameModesCanvas::Update action 117"
+    },
+    {
+      "address": "0x006E1DC8",
+      "replacement": "0x94054839",
+      "description": "Any-player GameModesCanvas::Update action 118"
+    },
+    {
+      "address": "0x006E1E00",
+      "replacement": "0x94054868",
+      "description": "Any-player GameModesCanvas::Update action 124"
+    },
+    {
+      "address": "0x006E1F90",
+      "replacement": "0x9405480E",
+      "description": "Any-player GameModesCanvas::Update action 119"
+    },
+    {
+      "address": "0x006F4C04",
+      "replacement": "0x9404FCA0",
+      "description": "Any-player GameStatsUI::Update action 117"
+    },
+    {
+      "address": "0x006F4CC0",
+      "replacement": "0x9404FC7B",
+      "description": "Any-player GameStatsUI::Update action 118"
+    },
+    {
+      "address": "0x006F5DA8",
+      "replacement": "0x9404F892",
+      "description": "Any-player GenerateScoreboard::Update action 144"
+    },
+    {
+      "address": "0x006F5F8C",
+      "replacement": "0x9404F7AA",
+      "description": "Any-player GenerateScoreboard::Update action 145"
+    },
+    {
+      "address": "0x007AC620",
+      "replacement": "0x94021E2D",
+      "description": "Any-player PGScreen::Update action 113"
+    },
+    {
+      "address": "0x007AC678",
+      "replacement": "0x94021E68",
+      "description": "Any-player PGScreen::Update action 114"
+    },
+    {
+      "address": "0x007D55B8",
+      "replacement": "0x94017A47",
+      "description": "Any-player SplashScript::Update action 113"
+    },
+    {
+      "address": "0x00830D7C",
+      "replacement": "0x14000006",
+      "description": "Do not wrap player numbers modulo 4"
+    },
+    {
+      "address": "0x00833C8C",
+      "replacement": "0x14000013",
+      "description": "Do not wrap connectivity lookup"
+    },
+    {
+      "address": "0x00833CF4",
+      "replacement": "0xD65F03C0",
+      "description": "Disable splitting a physical controller"
+    },
+    {
+      "address": "0x00833CF8",
+      "replacement": "0xD100C3FF",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833CFC",
+      "replacement": "0xA9002FEA",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D00",
+      "replacement": "0xA90137EC",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D04",
+      "replacement": "0xA9023FEE",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D08",
+      "replacement": "0xD53B420F",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D0C",
+      "replacement": "0xAA0803EE",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D10",
+      "replacement": "0x52800008",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D14",
+      "replacement": "0xB400048E",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D18",
+      "replacement": "0x386969C8",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D1C",
+      "replacement": "0xB000E54A",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D20",
+      "replacement": "0xF940E54A",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D24",
+      "replacement": "0xB400040A",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D28",
+      "replacement": "0xF940014A",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D2C",
+      "replacement": "0xB40003CA",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D30",
+      "replacement": "0xF9404D4A",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D34",
+      "replacement": "0xB400038A",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D38",
+      "replacement": "0xF940014A",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D3C",
+      "replacement": "0xB400034A",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D40",
+      "replacement": "0xF940414B",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D44",
+      "replacement": "0xEB0E017F",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D48",
+      "replacement": "0x540002E1",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D4C",
+      "replacement": "0xF9404D4A",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D50",
+      "replacement": "0xB40002AA",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D54",
+      "replacement": "0xB940194B",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D58",
+      "replacement": "0x3400026B",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D5C",
+      "replacement": "0x5280010C",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D60",
+      "replacement": "0x7100217F",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D64",
+      "replacement": "0x1A8C916B",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D68",
+      "replacement": "0x9100814A",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D6C",
+      "replacement": "0x52800008",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D70",
+      "replacement": "0xF940014C",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D74",
+      "replacement": "0xB40000EC",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D78",
+      "replacement": "0xF940358C",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D7C",
+      "replacement": "0xB40000AC",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D80",
+      "replacement": "0xB9402D8D",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D84",
+      "replacement": "0x3500006D",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D88",
+      "replacement": "0x3869698D",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D8C",
+      "replacement": "0x350000AD",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D90",
+      "replacement": "0x9100214A",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D94",
+      "replacement": "0xD100056B",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D98",
+      "replacement": "0x35FFFECB",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833D9C",
+      "replacement": "0x14000002",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833DA0",
+      "replacement": "0x52800028",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833DA4",
+      "replacement": "0xD51B420F",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833DA8",
+      "replacement": "0xA9423FEE",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833DAC",
+      "replacement": "0xA94137EC",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833DB0",
+      "replacement": "0xA9402FEA",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833DB4",
+      "replacement": "0x9100C3FF",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833DB8",
+      "replacement": "0xD65F03C0",
+      "description": "Menu action aggregator"
+    },
+    {
+      "address": "0x00833DBC",
+      "replacement": "0xD10083FF",
+      "description": "Menu input thunk 120 x8->w8"
+    },
+    {
+      "address": "0x00833DC0",
+      "replacement": "0xA90027E8",
+      "description": "Menu input thunk 120 x8->w8"
+    },
+    {
+      "address": "0x00833DC4",
+      "replacement": "0xF9000BFE",
+      "description": "Menu input thunk 120 x8->w8"
+    },
+    {
+      "address": "0x00833DC8",
+      "replacement": "0xAA0803E8",
+      "description": "Menu input thunk 120 x8->w8"
+    },
+    {
+      "address": "0x00833DCC",
+      "replacement": "0x52800F09",
+      "description": "Menu input thunk 120 x8->w8"
+    },
+    {
+      "address": "0x00833DD0",
+      "replacement": "0x97FFFFCA",
+      "description": "Menu input thunk 120 x8->w8"
+    },
+    {
+      "address": "0x00833DD4",
+      "replacement": "0xF9400BFE",
+      "description": "Menu input thunk 120 x8->w8"
+    },
+    {
+      "address": "0x00833DD8",
+      "replacement": "0xF94007E9",
+      "description": "Menu input thunk 120 x8->w8"
+    },
+    {
+      "address": "0x00833DDC",
+      "replacement": "0x910083FF",
+      "description": "Menu input thunk 120 x8->w8"
+    },
+    {
+      "address": "0x00833DE0",
+      "replacement": "0xD65F03C0",
+      "description": "Menu input thunk 120 x8->w8"
+    },
+    {
+      "address": "0x00833DE4",
+      "replacement": "0xD10083FF",
+      "description": "Menu input thunk 121 x8->w8"
+    },
+    {
+      "address": "0x00833DE8",
+      "replacement": "0xA90027E8",
+      "description": "Menu input thunk 121 x8->w8"
+    },
+    {
+      "address": "0x00833DEC",
+      "replacement": "0xF9000BFE",
+      "description": "Menu input thunk 121 x8->w8"
+    },
+    {
+      "address": "0x00833DF0",
+      "replacement": "0xAA0803E8",
+      "description": "Menu input thunk 121 x8->w8"
+    },
+    {
+      "address": "0x00833DF4",
+      "replacement": "0x52800F29",
+      "description": "Menu input thunk 121 x8->w8"
+    },
+    {
+      "address": "0x00833DF8",
+      "replacement": "0x97FFFFC0",
+      "description": "Menu input thunk 121 x8->w8"
+    },
+    {
+      "address": "0x00833DFC",
+      "replacement": "0xF9400BFE",
+      "description": "Menu input thunk 121 x8->w8"
+    },
+    {
+      "address": "0x00833E00",
+      "replacement": "0xF94007E9",
+      "description": "Menu input thunk 121 x8->w8"
+    },
+    {
+      "address": "0x00833E04",
+      "replacement": "0x910083FF",
+      "description": "Menu input thunk 121 x8->w8"
+    },
+    {
+      "address": "0x00833E08",
+      "replacement": "0xD65F03C0",
+      "description": "Menu input thunk 121 x8->w8"
+    },
+    {
+      "address": "0x00833E0C",
+      "replacement": "0xD10083FF",
+      "description": "Menu input thunk 140 x8->w8"
+    },
+    {
+      "address": "0x00833E10",
+      "replacement": "0xA90027E8",
+      "description": "Menu input thunk 140 x8->w8"
+    },
+    {
+      "address": "0x00833E14",
+      "replacement": "0xF9000BFE",
+      "description": "Menu input thunk 140 x8->w8"
+    },
+    {
+      "address": "0x00833E18",
+      "replacement": "0xAA0803E8",
+      "description": "Menu input thunk 140 x8->w8"
+    },
+    {
+      "address": "0x00833E1C",
+      "replacement": "0x52801189",
+      "description": "Menu input thunk 140 x8->w8"
+    },
+    {
+      "address": "0x00833E20",
+      "replacement": "0x97FFFFB6",
+      "description": "Menu input thunk 140 x8->w8"
+    },
+    {
+      "address": "0x00833E24",
+      "replacement": "0xF9400BFE",
+      "description": "Menu input thunk 140 x8->w8"
+    },
+    {
+      "address": "0x00833E28",
+      "replacement": "0xF94007E9",
+      "description": "Menu input thunk 140 x8->w8"
+    },
+    {
+      "address": "0x00833E2C",
+      "replacement": "0x910083FF",
+      "description": "Menu input thunk 140 x8->w8"
+    },
+    {
+      "address": "0x00833E30",
+      "replacement": "0xD65F03C0",
+      "description": "Menu input thunk 140 x8->w8"
+    },
+    {
+      "address": "0x00833E34",
+      "replacement": "0xD10083FF",
+      "description": "Menu input thunk 145 x8->w8"
+    },
+    {
+      "address": "0x00833E38",
+      "replacement": "0xA90027E8",
+      "description": "Menu input thunk 145 x8->w8"
+    },
+    {
+      "address": "0x00833E3C",
+      "replacement": "0xF9000BFE",
+      "description": "Menu input thunk 145 x8->w8"
+    },
+    {
+      "address": "0x00833E40",
+      "replacement": "0xAA0803E8",
+      "description": "Menu input thunk 145 x8->w8"
+    },
+    {
+      "address": "0x00833E44",
+      "replacement": "0x52801229",
+      "description": "Menu input thunk 145 x8->w8"
+    },
+    {
+      "address": "0x00833E48",
+      "replacement": "0x97FFFFAC",
+      "description": "Menu input thunk 145 x8->w8"
+    },
+    {
+      "address": "0x00833E4C",
+      "replacement": "0xF9400BFE",
+      "description": "Menu input thunk 145 x8->w8"
+    },
+    {
+      "address": "0x00833E50",
+      "replacement": "0xF94007E9",
+      "description": "Menu input thunk 145 x8->w8"
+    },
+    {
+      "address": "0x00833E54",
+      "replacement": "0x910083FF",
+      "description": "Menu input thunk 145 x8->w8"
+    },
+    {
+      "address": "0x00833E58",
+      "replacement": "0xD65F03C0",
+      "description": "Menu input thunk 145 x8->w8"
+    },
+    {
+      "address": "0x00833E5C",
+      "replacement": "0xD10083FF",
+      "description": "Menu input thunk 135 x8->w8"
+    },
+    {
+      "address": "0x00833E60",
+      "replacement": "0xA90027E8",
+      "description": "Menu input thunk 135 x8->w8"
+    },
+    {
+      "address": "0x00833E64",
+      "replacement": "0xF9000BFE",
+      "description": "Menu input thunk 135 x8->w8"
+    },
+    {
+      "address": "0x00833E68",
+      "replacement": "0xAA0803E8",
+      "description": "Menu input thunk 135 x8->w8"
+    },
+    {
+      "address": "0x00833E6C",
+      "replacement": "0x528010E9",
+      "description": "Menu input thunk 135 x8->w8"
+    },
+    {
+      "address": "0x00833E70",
+      "replacement": "0x97FFFFA2",
+      "description": "Menu input thunk 135 x8->w8"
+    },
+    {
+      "address": "0x00833E74",
+      "replacement": "0xF9400BFE",
+      "description": "Menu input thunk 135 x8->w8"
+    },
+    {
+      "address": "0x00833E78",
+      "replacement": "0xF94007E9",
+      "description": "Menu input thunk 135 x8->w8"
+    },
+    {
+      "address": "0x00833E7C",
+      "replacement": "0x910083FF",
+      "description": "Menu input thunk 135 x8->w8"
+    },
+    {
+      "address": "0x00833E80",
+      "replacement": "0xD65F03C0",
+      "description": "Menu input thunk 135 x8->w8"
+    },
+    {
+      "address": "0x00833E84",
+      "replacement": "0xD10083FF",
+      "description": "Menu input thunk 117 x8->w8"
+    },
+    {
+      "address": "0x00833E88",
+      "replacement": "0xA90027E8",
+      "description": "Menu input thunk 117 x8->w8"
+    },
+    {
+      "address": "0x00833E8C",
+      "replacement": "0xF9000BFE",
+      "description": "Menu input thunk 117 x8->w8"
+    },
+    {
+      "address": "0x00833E90",
+      "replacement": "0xAA0803E8",
+      "description": "Menu input thunk 117 x8->w8"
+    },
+    {
+      "address": "0x00833E94",
+      "replacement": "0x52800EA9",
+      "description": "Menu input thunk 117 x8->w8"
+    },
+    {
+      "address": "0x00833E98",
+      "replacement": "0x97FFFF98",
+      "description": "Menu input thunk 117 x8->w8"
+    },
+    {
+      "address": "0x00833E9C",
+      "replacement": "0xF9400BFE",
+      "description": "Menu input thunk 117 x8->w8"
+    },
+    {
+      "address": "0x00833EA0",
+      "replacement": "0xF94007E9",
+      "description": "Menu input thunk 117 x8->w8"
+    },
+    {
+      "address": "0x00833EA4",
+      "replacement": "0x910083FF",
+      "description": "Menu input thunk 117 x8->w8"
+    },
+    {
+      "address": "0x00833EA8",
+      "replacement": "0xD65F03C0",
+      "description": "Menu input thunk 117 x8->w8"
+    },
+    {
+      "address": "0x00833EAC",
+      "replacement": "0xD10083FF",
+      "description": "Menu input thunk 118 x8->w8"
+    },
+    {
+      "address": "0x00833EB0",
+      "replacement": "0xA90027E8",
+      "description": "Menu input thunk 118 x8->w8"
+    },
+    {
+      "address": "0x00833EB4",
+      "replacement": "0xF9000BFE",
+      "description": "Menu input thunk 118 x8->w8"
+    },
+    {
+      "address": "0x00833EB8",
+      "replacement": "0xAA0803E8",
+      "description": "Menu input thunk 118 x8->w8"
+    },
+    {
+      "address": "0x00833EBC",
+      "replacement": "0x52800EC9",
+      "description": "Menu input thunk 118 x8->w8"
+    },
+    {
+      "address": "0x00833EC0",
+      "replacement": "0x97FFFF8E",
+      "description": "Menu input thunk 118 x8->w8"
+    },
+    {
+      "address": "0x00833EC4",
+      "replacement": "0xF9400BFE",
+      "description": "Menu input thunk 118 x8->w8"
+    },
+    {
+      "address": "0x00833EC8",
+      "replacement": "0xF94007E9",
+      "description": "Menu input thunk 118 x8->w8"
+    },
+    {
+      "address": "0x00833ECC",
+      "replacement": "0x910083FF",
+      "description": "Menu input thunk 118 x8->w8"
+    },
+    {
+      "address": "0x00833ED0",
+      "replacement": "0xD65F03C0",
+      "description": "Menu input thunk 118 x8->w8"
+    },
+    {
+      "address": "0x00833ED4",
+      "replacement": "0xD10083FF",
+      "description": "Menu input thunk 113 x8->w8"
+    },
+    {
+      "address": "0x00833ED8",
+      "replacement": "0xA90027E8",
+      "description": "Menu input thunk 113 x8->w8"
+    },
+    {
+      "address": "0x00833EDC",
+      "replacement": "0xF9000BFE",
+      "description": "Menu input thunk 113 x8->w8"
+    },
+    {
+      "address": "0x00833EE0",
+      "replacement": "0xAA0803E8",
+      "description": "Menu input thunk 113 x8->w8"
+    },
+    {
+      "address": "0x00833EE4",
+      "replacement": "0x52800E29",
+      "description": "Menu input thunk 113 x8->w8"
+    },
+    {
+      "address": "0x00833EE8",
+      "replacement": "0x97FFFF84",
+      "description": "Menu input thunk 113 x8->w8"
+    },
+    {
+      "address": "0x00833EEC",
+      "replacement": "0xF9400BFE",
+      "description": "Menu input thunk 113 x8->w8"
+    },
+    {
+      "address": "0x00833EF0",
+      "replacement": "0xF94007E9",
+      "description": "Menu input thunk 113 x8->w8"
+    },
+    {
+      "address": "0x00833EF4",
+      "replacement": "0x910083FF",
+      "description": "Menu input thunk 113 x8->w8"
+    },
+    {
+      "address": "0x00833EF8",
+      "replacement": "0xD65F03C0",
+      "description": "Menu input thunk 113 x8->w8"
+    },
+    {
+      "address": "0x00833EFC",
+      "replacement": "0xD10083FF",
+      "description": "Menu input thunk 133 x8->w8"
+    },
+    {
+      "address": "0x00833F00",
+      "replacement": "0xA90027E8",
+      "description": "Menu input thunk 133 x8->w8"
+    },
+    {
+      "address": "0x00833F04",
+      "replacement": "0xF9000BFE",
+      "description": "Menu input thunk 133 x8->w8"
+    },
+    {
+      "address": "0x00833F08",
+      "replacement": "0xAA0803E8",
+      "description": "Menu input thunk 133 x8->w8"
+    },
+    {
+      "address": "0x00833F0C",
+      "replacement": "0x528010A9",
+      "description": "Menu input thunk 133 x8->w8"
+    },
+    {
+      "address": "0x00833F10",
+      "replacement": "0x97FFFF7A",
+      "description": "Menu input thunk 133 x8->w8"
+    },
+    {
+      "address": "0x00833F14",
+      "replacement": "0xF9400BFE",
+      "description": "Menu input thunk 133 x8->w8"
+    },
+    {
+      "address": "0x00833F18",
+      "replacement": "0xF94007E9",
+      "description": "Menu input thunk 133 x8->w8"
+    },
+    {
+      "address": "0x00833F1C",
+      "replacement": "0x910083FF",
+      "description": "Menu input thunk 133 x8->w8"
+    },
+    {
+      "address": "0x00833F20",
+      "replacement": "0xD65F03C0",
+      "description": "Menu input thunk 133 x8->w8"
+    },
+    {
+      "address": "0x00833F24",
+      "replacement": "0xD10083FF",
+      "description": "Menu input thunk 134 x8->w8"
+    },
+    {
+      "address": "0x00833F28",
+      "replacement": "0xA90027E8",
+      "description": "Menu input thunk 134 x8->w8"
+    },
+    {
+      "address": "0x00833F2C",
+      "replacement": "0xF9000BFE",
+      "description": "Menu input thunk 134 x8->w8"
+    },
+    {
+      "address": "0x00833F30",
+      "replacement": "0xAA0803E8",
+      "description": "Menu input thunk 134 x8->w8"
+    },
+    {
+      "address": "0x00833F34",
+      "replacement": "0x528010C9",
+      "description": "Menu input thunk 134 x8->w8"
+    },
+    {
+      "address": "0x00833F38",
+      "replacement": "0x97FFFF70",
+      "description": "Menu input thunk 134 x8->w8"
+    },
+    {
+      "address": "0x00833F3C",
+      "replacement": "0xF9400BFE",
+      "description": "Menu input thunk 134 x8->w8"
+    },
+    {
+      "address": "0x00833F40",
+      "replacement": "0xF94007E9",
+      "description": "Menu input thunk 134 x8->w8"
+    },
+    {
+      "address": "0x00833F44",
+      "replacement": "0x910083FF",
+      "description": "Menu input thunk 134 x8->w8"
+    },
+    {
+      "address": "0x00833F48",
+      "replacement": "0xD65F03C0",
+      "description": "Menu input thunk 134 x8->w8"
+    },
+    {
+      "address": "0x00833F4C",
+      "replacement": "0xD10083FF",
+      "description": "Menu input thunk 136 x8->w8"
+    },
+    {
+      "address": "0x00833F50",
+      "replacement": "0xA90027E8",
+      "description": "Menu input thunk 136 x8->w8"
+    },
+    {
+      "address": "0x00833F54",
+      "replacement": "0xF9000BFE",
+      "description": "Menu input thunk 136 x8->w8"
+    },
+    {
+      "address": "0x00833F58",
+      "replacement": "0xAA0803E8",
+      "description": "Menu input thunk 136 x8->w8"
+    },
+    {
+      "address": "0x00833F5C",
+      "replacement": "0x52801109",
+      "description": "Menu input thunk 136 x8->w8"
+    },
+    {
+      "address": "0x00833F60",
+      "replacement": "0x97FFFF66",
+      "description": "Menu input thunk 136 x8->w8"
+    },
+    {
+      "address": "0x00833F64",
+      "replacement": "0xF9400BFE",
+      "description": "Menu input thunk 136 x8->w8"
+    },
+    {
+      "address": "0x00833F68",
+      "replacement": "0xF94007E9",
+      "description": "Menu input thunk 136 x8->w8"
+    },
+    {
+      "address": "0x00833F6C",
+      "replacement": "0x910083FF",
+      "description": "Menu input thunk 136 x8->w8"
+    },
+    {
+      "address": "0x00833F70",
+      "replacement": "0xD65F03C0",
+      "description": "Menu input thunk 136 x8->w8"
+    },
+    {
+      "address": "0x00833F74",
+      "replacement": "0xD10083FF",
+      "description": "Menu input thunk 113 x9->w9"
+    },
+    {
+      "address": "0x00833F78",
+      "replacement": "0xA90027E8",
+      "description": "Menu input thunk 113 x9->w9"
+    },
+    {
+      "address": "0x00833F7C",
+      "replacement": "0xF9000BFE",
+      "description": "Menu input thunk 113 x9->w9"
+    },
+    {
+      "address": "0x00833F80",
+      "replacement": "0xAA0903E8",
+      "description": "Menu input thunk 113 x9->w9"
+    },
+    {
+      "address": "0x00833F84",
+      "replacement": "0x52800E29",
+      "description": "Menu input thunk 113 x9->w9"
+    },
+    {
+      "address": "0x00833F88",
+      "replacement": "0x97FFFF5C",
+      "description": "Menu input thunk 113 x9->w9"
+    },
+    {
+      "address": "0x00833F8C",
+      "replacement": "0xF9400BFE",
+      "description": "Menu input thunk 113 x9->w9"
+    },
+    {
+      "address": "0x00833F90",
+      "replacement": "0x2A0803E9",
+      "description": "Menu input thunk 113 x9->w9"
+    },
+    {
+      "address": "0x00833F94",
+      "replacement": "0xF94003E8",
+      "description": "Menu input thunk 113 x9->w9"
+    },
+    {
+      "address": "0x00833F98",
+      "replacement": "0x910083FF",
+      "description": "Menu input thunk 113 x9->w9"
+    },
+    {
+      "address": "0x00833F9C",
+      "replacement": "0xD65F03C0",
+      "description": "Menu input thunk 113 x9->w9"
+    },
+    {
+      "address": "0x00833FA0",
+      "replacement": "0xD10083FF",
+      "description": "Menu input thunk 124 x8->w8"
+    },
+    {
+      "address": "0x00833FA4",
+      "replacement": "0xA90027E8",
+      "description": "Menu input thunk 124 x8->w8"
+    },
+    {
+      "address": "0x00833FA8",
+      "replacement": "0xF9000BFE",
+      "description": "Menu input thunk 124 x8->w8"
+    },
+    {
+      "address": "0x00833FAC",
+      "replacement": "0xAA0803E8",
+      "description": "Menu input thunk 124 x8->w8"
+    },
+    {
+      "address": "0x00833FB0",
+      "replacement": "0x52800F89",
+      "description": "Menu input thunk 124 x8->w8"
+    },
+    {
+      "address": "0x00833FB4",
+      "replacement": "0x97FFFF51",
+      "description": "Menu input thunk 124 x8->w8"
+    },
+    {
+      "address": "0x00833FB8",
+      "replacement": "0xF9400BFE",
+      "description": "Menu input thunk 124 x8->w8"
+    },
+    {
+      "address": "0x00833FBC",
+      "replacement": "0xF94007E9",
+      "description": "Menu input thunk 124 x8->w8"
+    },
+    {
+      "address": "0x00833FC0",
+      "replacement": "0x910083FF",
+      "description": "Menu input thunk 124 x8->w8"
+    },
+    {
+      "address": "0x00833FC4",
+      "replacement": "0xD65F03C0",
+      "description": "Menu input thunk 124 x8->w8"
+    },
+    {
+      "address": "0x00833FC8",
+      "replacement": "0xD10083FF",
+      "description": "Menu input thunk 119 x8->w8"
+    },
+    {
+      "address": "0x00833FCC",
+      "replacement": "0xA90027E8",
+      "description": "Menu input thunk 119 x8->w8"
+    },
+    {
+      "address": "0x00833FD0",
+      "replacement": "0xF9000BFE",
+      "description": "Menu input thunk 119 x8->w8"
+    },
+    {
+      "address": "0x00833FD4",
+      "replacement": "0xAA0803E8",
+      "description": "Menu input thunk 119 x8->w8"
+    },
+    {
+      "address": "0x00833FD8",
+      "replacement": "0x52800EE9",
+      "description": "Menu input thunk 119 x8->w8"
+    },
+    {
+      "address": "0x00833FDC",
+      "replacement": "0x97FFFF47",
+      "description": "Menu input thunk 119 x8->w8"
+    },
+    {
+      "address": "0x00833FE0",
+      "replacement": "0xF9400BFE",
+      "description": "Menu input thunk 119 x8->w8"
+    },
+    {
+      "address": "0x00833FE4",
+      "replacement": "0xF94007E9",
+      "description": "Menu input thunk 119 x8->w8"
+    },
+    {
+      "address": "0x00833FE8",
+      "replacement": "0x910083FF",
+      "description": "Menu input thunk 119 x8->w8"
+    },
+    {
+      "address": "0x00833FEC",
+      "replacement": "0xD65F03C0",
+      "description": "Menu input thunk 119 x8->w8"
+    },
+    {
+      "address": "0x00833FF0",
+      "replacement": "0xD10083FF",
+      "description": "Menu input thunk 144 x8->w8"
+    },
+    {
+      "address": "0x00833FF4",
+      "replacement": "0xA90027E8",
+      "description": "Menu input thunk 144 x8->w8"
+    },
+    {
+      "address": "0x00833FF8",
+      "replacement": "0xF9000BFE",
+      "description": "Menu input thunk 144 x8->w8"
+    },
+    {
+      "address": "0x00833FFC",
+      "replacement": "0xAA0803E8",
+      "description": "Menu input thunk 144 x8->w8"
+    },
+    {
+      "address": "0x00834000",
+      "replacement": "0x52801209",
+      "description": "Menu input thunk 144 x8->w8"
+    },
+    {
+      "address": "0x00834004",
+      "replacement": "0x97FFFF3D",
+      "description": "Menu input thunk 144 x8->w8"
+    },
+    {
+      "address": "0x00834008",
+      "replacement": "0xF9400BFE",
+      "description": "Menu input thunk 144 x8->w8"
+    },
+    {
+      "address": "0x0083400C",
+      "replacement": "0xF94007E9",
+      "description": "Menu input thunk 144 x8->w8"
+    },
+    {
+      "address": "0x00834010",
+      "replacement": "0x910083FF",
+      "description": "Menu input thunk 144 x8->w8"
+    },
+    {
+      "address": "0x00834014",
+      "replacement": "0xD65F03C0",
+      "description": "Menu input thunk 144 x8->w8"
+    },
+    {
+      "address": "0x00834018",
+      "replacement": "0xD10083FF",
+      "description": "Menu input thunk 114 x8->w8"
+    },
+    {
+      "address": "0x0083401C",
+      "replacement": "0xA90027E8",
+      "description": "Menu input thunk 114 x8->w8"
+    },
+    {
+      "address": "0x00834020",
+      "replacement": "0xF9000BFE",
+      "description": "Menu input thunk 114 x8->w8"
+    },
+    {
+      "address": "0x00834024",
+      "replacement": "0xAA0803E8",
+      "description": "Menu input thunk 114 x8->w8"
+    },
+    {
+      "address": "0x00834028",
+      "replacement": "0x52800E49",
+      "description": "Menu input thunk 114 x8->w8"
+    },
+    {
+      "address": "0x0083402C",
+      "replacement": "0x97FFFF33",
+      "description": "Menu input thunk 114 x8->w8"
+    },
+    {
+      "address": "0x00834030",
+      "replacement": "0xF9400BFE",
+      "description": "Menu input thunk 114 x8->w8"
+    },
+    {
+      "address": "0x00834034",
+      "replacement": "0xF94007E9",
+      "description": "Menu input thunk 114 x8->w8"
+    },
+    {
+      "address": "0x00834038",
+      "replacement": "0x910083FF",
+      "description": "Menu input thunk 114 x8->w8"
+    },
+    {
+      "address": "0x0083403C",
+      "replacement": "0xD65F03C0",
+      "description": "Menu input thunk 114 x8->w8"
+    },
+    {
+      "address": "0x00834040",
+      "replacement": "0xD10083FF",
+      "description": "Menu input thunk 132 x8->w8"
+    },
+    {
+      "address": "0x00834044",
+      "replacement": "0xA90027E8",
+      "description": "Menu input thunk 132 x8->w8"
+    },
+    {
+      "address": "0x00834048",
+      "replacement": "0xF9000BFE",
+      "description": "Menu input thunk 132 x8->w8"
+    },
+    {
+      "address": "0x0083404C",
+      "replacement": "0xAA0803E8",
+      "description": "Menu input thunk 132 x8->w8"
+    },
+    {
+      "address": "0x00834050",
+      "replacement": "0x52801089",
+      "description": "Menu input thunk 132 x8->w8"
+    },
+    {
+      "address": "0x00834054",
+      "replacement": "0x97FFFF29",
+      "description": "Menu input thunk 132 x8->w8"
+    },
+    {
+      "address": "0x00834058",
+      "replacement": "0xF9400BFE",
+      "description": "Menu input thunk 132 x8->w8"
+    },
+    {
+      "address": "0x0083405C",
+      "replacement": "0xF94007E9",
+      "description": "Menu input thunk 132 x8->w8"
+    },
+    {
+      "address": "0x00834060",
+      "replacement": "0x910083FF",
+      "description": "Menu input thunk 132 x8->w8"
+    },
+    {
+      "address": "0x00834064",
+      "replacement": "0xD65F03C0",
+      "description": "Menu input thunk 132 x8->w8"
+    },
+    {
+      "address": "0x00834068",
+      "replacement": "0xD10083FF",
+      "description": "Menu input thunk 131 x8->w8"
+    },
+    {
+      "address": "0x0083406C",
+      "replacement": "0xA90027E8",
+      "description": "Menu input thunk 131 x8->w8"
+    },
+    {
+      "address": "0x00834070",
+      "replacement": "0xF9000BFE",
+      "description": "Menu input thunk 131 x8->w8"
+    },
+    {
+      "address": "0x00834074",
+      "replacement": "0xAA0803E8",
+      "description": "Menu input thunk 131 x8->w8"
+    },
+    {
+      "address": "0x00834078",
+      "replacement": "0x52801069",
+      "description": "Menu input thunk 131 x8->w8"
+    },
+    {
+      "address": "0x0083407C",
+      "replacement": "0x97FFFF1F",
+      "description": "Menu input thunk 131 x8->w8"
+    },
+    {
+      "address": "0x00834080",
+      "replacement": "0xF9400BFE",
+      "description": "Menu input thunk 131 x8->w8"
+    },
+    {
+      "address": "0x00834084",
+      "replacement": "0xF94007E9",
+      "description": "Menu input thunk 131 x8->w8"
+    },
+    {
+      "address": "0x00834088",
+      "replacement": "0x910083FF",
+      "description": "Menu input thunk 131 x8->w8"
+    },
+    {
+      "address": "0x0083408C",
+      "replacement": "0xD65F03C0",
+      "description": "Menu input thunk 131 x8->w8"
+    },
+    {
+      "address": "0x00834090",
+      "replacement": "0xD10083FF",
+      "description": "Menu input thunk 127 x8->w1"
+    },
+    {
+      "address": "0x00834094",
+      "replacement": "0xA90027E8",
+      "description": "Menu input thunk 127 x8->w1"
+    },
+    {
+      "address": "0x00834098",
+      "replacement": "0xF9000BFE",
+      "description": "Menu input thunk 127 x8->w1"
+    },
+    {
+      "address": "0x0083409C",
+      "replacement": "0xAA0803E8",
+      "description": "Menu input thunk 127 x8->w1"
+    },
+    {
+      "address": "0x008340A0",
+      "replacement": "0x52800FE9",
+      "description": "Menu input thunk 127 x8->w1"
+    },
+    {
+      "address": "0x008340A4",
+      "replacement": "0x97FFFF15",
+      "description": "Menu input thunk 127 x8->w1"
+    },
+    {
+      "address": "0x008340A8",
+      "replacement": "0xF9400BFE",
+      "description": "Menu input thunk 127 x8->w1"
+    },
+    {
+      "address": "0x008340AC",
+      "replacement": "0x2A0803E1",
+      "description": "Menu input thunk 127 x8->w1"
+    },
+    {
+      "address": "0x008340B0",
+      "replacement": "0xA94027E8",
+      "description": "Menu input thunk 127 x8->w1"
+    },
+    {
+      "address": "0x008340B4",
+      "replacement": "0x910083FF",
+      "description": "Menu input thunk 127 x8->w1"
+    },
+    {
+      "address": "0x008340B8",
+      "replacement": "0xD65F03C0",
+      "description": "Menu input thunk 127 x8->w1"
+    },
+    {
+      "address": "0x008340CC",
+      "replacement": "0xD65F03C0",
+      "description": "Disable unsplitting a physical controller"
+    },
+    {
+      "address": "0x008340D0",
+      "replacement": "0xD10083FF",
+      "description": "Menu input thunk 125 x8->w8"
+    },
+    {
+      "address": "0x008340D4",
+      "replacement": "0xA90027E8",
+      "description": "Menu input thunk 125 x8->w8"
+    },
+    {
+      "address": "0x008340D8",
+      "replacement": "0xF9000BFE",
+      "description": "Menu input thunk 125 x8->w8"
+    },
+    {
+      "address": "0x008340DC",
+      "replacement": "0xAA0803E8",
+      "description": "Menu input thunk 125 x8->w8"
+    },
+    {
+      "address": "0x008340E0",
+      "replacement": "0x52800FA9",
+      "description": "Menu input thunk 125 x8->w8"
+    },
+    {
+      "address": "0x008340E4",
+      "replacement": "0x97FFFF05",
+      "description": "Menu input thunk 125 x8->w8"
+    },
+    {
+      "address": "0x008340E8",
+      "replacement": "0xF9400BFE",
+      "description": "Menu input thunk 125 x8->w8"
+    },
+    {
+      "address": "0x008340EC",
+      "replacement": "0xF94007E9",
+      "description": "Menu input thunk 125 x8->w8"
+    },
+    {
+      "address": "0x008340F0",
+      "replacement": "0x910083FF",
+      "description": "Menu input thunk 125 x8->w8"
+    },
+    {
+      "address": "0x008340F4",
+      "replacement": "0xD65F03C0",
+      "description": "Menu input thunk 125 x8->w8"
+    },
+    {
+      "address": "0x008340F8",
+      "replacement": "0xD10083FF",
+      "description": "Menu input thunk 120 x8->w9"
+    },
+    {
+      "address": "0x008340FC",
+      "replacement": "0xA90027E8",
+      "description": "Menu input thunk 120 x8->w9"
+    },
+    {
+      "address": "0x00834100",
+      "replacement": "0xF9000BFE",
+      "description": "Menu input thunk 120 x8->w9"
+    },
+    {
+      "address": "0x00834104",
+      "replacement": "0xAA0803E8",
+      "description": "Menu input thunk 120 x8->w9"
+    },
+    {
+      "address": "0x00834108",
+      "replacement": "0x52800F09",
+      "description": "Menu input thunk 120 x8->w9"
+    },
+    {
+      "address": "0x0083410C",
+      "replacement": "0x97FFFEFB",
+      "description": "Menu input thunk 120 x8->w9"
+    },
+    {
+      "address": "0x00834110",
+      "replacement": "0xF9400BFE",
+      "description": "Menu input thunk 120 x8->w9"
+    },
+    {
+      "address": "0x00834114",
+      "replacement": "0x2A0803E9",
+      "description": "Menu input thunk 120 x8->w9"
+    },
+    {
+      "address": "0x00834118",
+      "replacement": "0xF94003E8",
+      "description": "Menu input thunk 120 x8->w9"
+    },
+    {
+      "address": "0x0083411C",
+      "replacement": "0x910083FF",
+      "description": "Menu input thunk 120 x8->w9"
+    },
+    {
+      "address": "0x00834120",
+      "replacement": "0xD65F03C0",
+      "description": "Menu input thunk 120 x8->w9"
+    },
+    {
+      "address": "0x00834124",
+      "replacement": "0xD10083FF",
+      "description": "Menu input thunk 115 x8->w8"
+    },
+    {
+      "address": "0x00834128",
+      "replacement": "0xA90027E8",
+      "description": "Menu input thunk 115 x8->w8"
+    },
+    {
+      "address": "0x0083412C",
+      "replacement": "0xF9000BFE",
+      "description": "Menu input thunk 115 x8->w8"
+    },
+    {
+      "address": "0x00834130",
+      "replacement": "0xAA0803E8",
+      "description": "Menu input thunk 115 x8->w8"
+    },
+    {
+      "address": "0x00834134",
+      "replacement": "0x52800E69",
+      "description": "Menu input thunk 115 x8->w8"
+    },
+    {
+      "address": "0x00834138",
+      "replacement": "0x97FFFEF0",
+      "description": "Menu input thunk 115 x8->w8"
+    },
+    {
+      "address": "0x0083413C",
+      "replacement": "0xF9400BFE",
+      "description": "Menu input thunk 115 x8->w8"
+    },
+    {
+      "address": "0x00834140",
+      "replacement": "0xF94007E9",
+      "description": "Menu input thunk 115 x8->w8"
+    },
+    {
+      "address": "0x00834144",
+      "replacement": "0x910083FF",
+      "description": "Menu input thunk 115 x8->w8"
+    },
+    {
+      "address": "0x00834148",
+      "replacement": "0xD65F03C0",
+      "description": "Menu input thunk 115 x8->w8"
+    },
+    {
+      "address": "0x0083414C",
+      "replacement": "0xD10083FF",
+      "description": "Menu input thunk 139 x8->w8"
+    },
+    {
+      "address": "0x00834150",
+      "replacement": "0xA90027E8",
+      "description": "Menu input thunk 139 x8->w8"
+    },
+    {
+      "address": "0x00834154",
+      "replacement": "0xF9000BFE",
+      "description": "Menu input thunk 139 x8->w8"
+    },
+    {
+      "address": "0x00834158",
+      "replacement": "0xAA0803E8",
+      "description": "Menu input thunk 139 x8->w8"
+    },
+    {
+      "address": "0x0083415C",
+      "replacement": "0x52801169",
+      "description": "Menu input thunk 139 x8->w8"
+    },
+    {
+      "address": "0x00834160",
+      "replacement": "0x97FFFEE6",
+      "description": "Menu input thunk 139 x8->w8"
+    },
+    {
+      "address": "0x00834164",
+      "replacement": "0xF9400BFE",
+      "description": "Menu input thunk 139 x8->w8"
+    },
+    {
+      "address": "0x00834168",
+      "replacement": "0xF94007E9",
+      "description": "Menu input thunk 139 x8->w8"
+    },
+    {
+      "address": "0x0083416C",
+      "replacement": "0x910083FF",
+      "description": "Menu input thunk 139 x8->w8"
+    },
+    {
+      "address": "0x00834170",
+      "replacement": "0xD65F03C0",
+      "description": "Menu input thunk 139 x8->w8"
+    },
+    {
+      "address": "0x00834174",
+      "replacement": "0xD10083FF",
+      "description": "Menu input thunk 137 x8->w8"
+    },
+    {
+      "address": "0x00834178",
+      "replacement": "0xA90027E8",
+      "description": "Menu input thunk 137 x8->w8"
+    },
+    {
+      "address": "0x0083417C",
+      "replacement": "0xF9000BFE",
+      "description": "Menu input thunk 137 x8->w8"
+    },
+    {
+      "address": "0x00834180",
+      "replacement": "0xAA0803E8",
+      "description": "Menu input thunk 137 x8->w8"
+    },
+    {
+      "address": "0x00834184",
+      "replacement": "0x52801129",
+      "description": "Menu input thunk 137 x8->w8"
+    },
+    {
+      "address": "0x00834188",
+      "replacement": "0x97FFFEDC",
+      "description": "Menu input thunk 137 x8->w8"
+    },
+    {
+      "address": "0x0083418C",
+      "replacement": "0xF9400BFE",
+      "description": "Menu input thunk 137 x8->w8"
+    },
+    {
+      "address": "0x00834190",
+      "replacement": "0xF94007E9",
+      "description": "Menu input thunk 137 x8->w8"
+    },
+    {
+      "address": "0x00834194",
+      "replacement": "0x910083FF",
+      "description": "Menu input thunk 137 x8->w8"
+    },
+    {
+      "address": "0x00834198",
+      "replacement": "0xD65F03C0",
+      "description": "Menu input thunk 137 x8->w8"
+    },
+    {
+      "address": "0x0083419C",
+      "replacement": "0xD10083FF",
+      "description": "Menu input thunk 138 x8->w8"
+    },
+    {
+      "address": "0x008341A0",
+      "replacement": "0xA90027E8",
+      "description": "Menu input thunk 138 x8->w8"
+    },
+    {
+      "address": "0x008341A4",
+      "replacement": "0xF9000BFE",
+      "description": "Menu input thunk 138 x8->w8"
+    },
+    {
+      "address": "0x008341A8",
+      "replacement": "0xAA0803E8",
+      "description": "Menu input thunk 138 x8->w8"
+    },
+    {
+      "address": "0x008341AC",
+      "replacement": "0x52801149",
+      "description": "Menu input thunk 138 x8->w8"
+    },
+    {
+      "address": "0x008341B0",
+      "replacement": "0x97FFFED2",
+      "description": "Menu input thunk 138 x8->w8"
+    },
+    {
+      "address": "0x008341B4",
+      "replacement": "0xF9400BFE",
+      "description": "Menu input thunk 138 x8->w8"
+    },
+    {
+      "address": "0x008341B8",
+      "replacement": "0xF94007E9",
+      "description": "Menu input thunk 138 x8->w8"
+    },
+    {
+      "address": "0x008341BC",
+      "replacement": "0x910083FF",
+      "description": "Menu input thunk 138 x8->w8"
+    },
+    {
+      "address": "0x008341C0",
+      "replacement": "0xD65F03C0",
+      "description": "Menu input thunk 138 x8->w8"
+    },
+    {
+      "address": "0x008341C4",
+      "replacement": "0xD10083FF",
+      "description": "Menu input thunk 109 x8->w8"
+    },
+    {
+      "address": "0x008341C8",
+      "replacement": "0xA90027E8",
+      "description": "Menu input thunk 109 x8->w8"
+    },
+    {
+      "address": "0x008341CC",
+      "replacement": "0xF9000BFE",
+      "description": "Menu input thunk 109 x8->w8"
+    },
+    {
+      "address": "0x008341D0",
+      "replacement": "0xAA0803E8",
+      "description": "Menu input thunk 109 x8->w8"
+    },
+    {
+      "address": "0x008341D4",
+      "replacement": "0x52800DA9",
+      "description": "Menu input thunk 109 x8->w8"
+    },
+    {
+      "address": "0x008341D8",
+      "replacement": "0x97FFFEC8",
+      "description": "Menu input thunk 109 x8->w8"
+    },
+    {
+      "address": "0x008341DC",
+      "replacement": "0xF9400BFE",
+      "description": "Menu input thunk 109 x8->w8"
+    },
+    {
+      "address": "0x008341E0",
+      "replacement": "0xF94007E9",
+      "description": "Menu input thunk 109 x8->w8"
+    },
+    {
+      "address": "0x008341E4",
+      "replacement": "0x910083FF",
+      "description": "Menu input thunk 109 x8->w8"
+    },
+    {
+      "address": "0x008341E8",
+      "replacement": "0xD65F03C0",
+      "description": "Menu input thunk 109 x8->w8"
+    },
+    {
+      "address": "0x008341EC",
+      "replacement": "0xD10083FF",
+      "description": "Menu input thunk 110 x8->w8"
+    },
+    {
+      "address": "0x008341F0",
+      "replacement": "0xA90027E8",
+      "description": "Menu input thunk 110 x8->w8"
+    },
+    {
+      "address": "0x008341F4",
+      "replacement": "0xF9000BFE",
+      "description": "Menu input thunk 110 x8->w8"
+    },
+    {
+      "address": "0x008341F8",
+      "replacement": "0xAA0803E8",
+      "description": "Menu input thunk 110 x8->w8"
+    },
+    {
+      "address": "0x008341FC",
+      "replacement": "0x52800DC9",
+      "description": "Menu input thunk 110 x8->w8"
+    },
+    {
+      "address": "0x00834200",
+      "replacement": "0x97FFFEBE",
+      "description": "Menu input thunk 110 x8->w8"
+    },
+    {
+      "address": "0x00834204",
+      "replacement": "0xF9400BFE",
+      "description": "Menu input thunk 110 x8->w8"
+    },
+    {
+      "address": "0x00834208",
+      "replacement": "0xF94007E9",
+      "description": "Menu input thunk 110 x8->w8"
+    },
+    {
+      "address": "0x0083420C",
+      "replacement": "0x910083FF",
+      "description": "Menu input thunk 110 x8->w8"
+    },
+    {
+      "address": "0x00834210",
+      "replacement": "0xD65F03C0",
+      "description": "Menu input thunk 110 x8->w8"
+    },
+    {
+      "address": "0x00834214",
+      "replacement": "0xD10083FF",
+      "description": "Menu input thunk 111 x8->w8"
+    },
+    {
+      "address": "0x00834218",
+      "replacement": "0xA90027E8",
+      "description": "Menu input thunk 111 x8->w8"
+    },
+    {
+      "address": "0x0083421C",
+      "replacement": "0xF9000BFE",
+      "description": "Menu input thunk 111 x8->w8"
+    },
+    {
+      "address": "0x00834220",
+      "replacement": "0xAA0803E8",
+      "description": "Menu input thunk 111 x8->w8"
+    },
+    {
+      "address": "0x00834224",
+      "replacement": "0x52800DE9",
+      "description": "Menu input thunk 111 x8->w8"
+    },
+    {
+      "address": "0x00834228",
+      "replacement": "0x97FFFEB4",
+      "description": "Menu input thunk 111 x8->w8"
+    },
+    {
+      "address": "0x0083422C",
+      "replacement": "0xF9400BFE",
+      "description": "Menu input thunk 111 x8->w8"
+    },
+    {
+      "address": "0x00834230",
+      "replacement": "0xF94007E9",
+      "description": "Menu input thunk 111 x8->w8"
+    },
+    {
+      "address": "0x00834234",
+      "replacement": "0x910083FF",
+      "description": "Menu input thunk 111 x8->w8"
+    },
+    {
+      "address": "0x00834238",
+      "replacement": "0xD65F03C0",
+      "description": "Menu input thunk 111 x8->w8"
+    },
+    {
+      "address": "0x0083423C",
+      "replacement": "0xD10083FF",
+      "description": "Menu input thunk 112 x8->w8"
+    },
+    {
+      "address": "0x00834240",
+      "replacement": "0xA90027E8",
+      "description": "Menu input thunk 112 x8->w8"
+    },
+    {
+      "address": "0x00834244",
+      "replacement": "0xF9000BFE",
+      "description": "Menu input thunk 112 x8->w8"
+    },
+    {
+      "address": "0x00834248",
+      "replacement": "0xAA0803E8",
+      "description": "Menu input thunk 112 x8->w8"
+    },
+    {
+      "address": "0x0083424C",
+      "replacement": "0x52800E09",
+      "description": "Menu input thunk 112 x8->w8"
+    },
+    {
+      "address": "0x00834250",
+      "replacement": "0x97FFFEAA",
+      "description": "Menu input thunk 112 x8->w8"
+    },
+    {
+      "address": "0x00834254",
+      "replacement": "0xF9400BFE",
+      "description": "Menu input thunk 112 x8->w8"
+    },
+    {
+      "address": "0x00834258",
+      "replacement": "0xF94007E9",
+      "description": "Menu input thunk 112 x8->w8"
+    },
+    {
+      "address": "0x0083425C",
+      "replacement": "0x910083FF",
+      "description": "Menu input thunk 112 x8->w8"
+    },
+    {
+      "address": "0x00834260",
+      "replacement": "0xD65F03C0",
+      "description": "Menu input thunk 112 x8->w8"
+    },
+    {
+      "address": "0x00834264",
+      "replacement": "0xD10083FF",
+      "description": "Menu input thunk 146 x8->w8"
+    },
+    {
+      "address": "0x00834268",
+      "replacement": "0xA90027E8",
+      "description": "Menu input thunk 146 x8->w8"
+    },
+    {
+      "address": "0x0083426C",
+      "replacement": "0xF9000BFE",
+      "description": "Menu input thunk 146 x8->w8"
+    },
+    {
+      "address": "0x00834270",
+      "replacement": "0xAA0803E8",
+      "description": "Menu input thunk 146 x8->w8"
+    },
+    {
+      "address": "0x00834274",
+      "replacement": "0x52801249",
+      "description": "Menu input thunk 146 x8->w8"
+    },
+    {
+      "address": "0x00834278",
+      "replacement": "0x97FFFEA0",
+      "description": "Menu input thunk 146 x8->w8"
+    },
+    {
+      "address": "0x0083427C",
+      "replacement": "0xF9400BFE",
+      "description": "Menu input thunk 146 x8->w8"
+    },
+    {
+      "address": "0x00834280",
+      "replacement": "0xF94007E9",
+      "description": "Menu input thunk 146 x8->w8"
+    },
+    {
+      "address": "0x00834284",
+      "replacement": "0x910083FF",
+      "description": "Menu input thunk 146 x8->w8"
+    },
+    {
+      "address": "0x00834288",
+      "replacement": "0xD65F03C0",
+      "description": "Menu input thunk 146 x8->w8"
+    },
+    {
+      "address": "0x0083428C",
+      "replacement": "0xD10083FF",
+      "description": "Menu input thunk 143 x8->w8"
+    },
+    {
+      "address": "0x00834290",
+      "replacement": "0xA90027E8",
+      "description": "Menu input thunk 143 x8->w8"
+    },
+    {
+      "address": "0x00834294",
+      "replacement": "0xF9000BFE",
+      "description": "Menu input thunk 143 x8->w8"
+    },
+    {
+      "address": "0x00834298",
+      "replacement": "0xAA0803E8",
+      "description": "Menu input thunk 143 x8->w8"
+    },
+    {
+      "address": "0x0083429C",
+      "replacement": "0x528011E9",
+      "description": "Menu input thunk 143 x8->w8"
+    },
+    {
+      "address": "0x008342A0",
+      "replacement": "0x97FFFE96",
+      "description": "Menu input thunk 143 x8->w8"
+    },
+    {
+      "address": "0x008342A4",
+      "replacement": "0xF9400BFE",
+      "description": "Menu input thunk 143 x8->w8"
+    },
+    {
+      "address": "0x008342A8",
+      "replacement": "0xF94007E9",
+      "description": "Menu input thunk 143 x8->w8"
+    },
+    {
+      "address": "0x008342AC",
+      "replacement": "0x910083FF",
+      "description": "Menu input thunk 143 x8->w8"
+    },
+    {
+      "address": "0x008342B0",
+      "replacement": "0xD65F03C0",
+      "description": "Menu input thunk 143 x8->w8"
+    },
+    {
+      "address": "0x008342B4",
+      "replacement": "0xD10083FF",
+      "description": "Menu input thunk 117 x8->w9"
+    },
+    {
+      "address": "0x008342B8",
+      "replacement": "0xA90027E8",
+      "description": "Menu input thunk 117 x8->w9"
+    },
+    {
+      "address": "0x008342BC",
+      "replacement": "0xF9000BFE",
+      "description": "Menu input thunk 117 x8->w9"
+    },
+    {
+      "address": "0x008342C0",
+      "replacement": "0xAA0803E8",
+      "description": "Menu input thunk 117 x8->w9"
+    },
+    {
+      "address": "0x008342C4",
+      "replacement": "0x52800EA9",
+      "description": "Menu input thunk 117 x8->w9"
+    },
+    {
+      "address": "0x008342C8",
+      "replacement": "0x97FFFE8C",
+      "description": "Menu input thunk 117 x8->w9"
+    },
+    {
+      "address": "0x008342CC",
+      "replacement": "0xF9400BFE",
+      "description": "Menu input thunk 117 x8->w9"
+    },
+    {
+      "address": "0x008342D0",
+      "replacement": "0x2A0803E9",
+      "description": "Menu input thunk 117 x8->w9"
+    },
+    {
+      "address": "0x008342D4",
+      "replacement": "0xF94003E8",
+      "description": "Menu input thunk 117 x8->w9"
+    },
+    {
+      "address": "0x008342D8",
+      "replacement": "0x910083FF",
+      "description": "Menu input thunk 117 x8->w9"
+    },
+    {
+      "address": "0x008342DC",
+      "replacement": "0xD65F03C0",
+      "description": "Menu input thunk 117 x8->w9"
+    },
+    {
+      "address": "0x008342E0",
+      "replacement": "0xD10083FF",
+      "description": "Menu input thunk 126 x8->w8"
+    },
+    {
+      "address": "0x008342E4",
+      "replacement": "0xA90027E8",
+      "description": "Menu input thunk 126 x8->w8"
+    },
+    {
+      "address": "0x008342E8",
+      "replacement": "0xF9000BFE",
+      "description": "Menu input thunk 126 x8->w8"
+    },
+    {
+      "address": "0x008342EC",
+      "replacement": "0xAA0803E8",
+      "description": "Menu input thunk 126 x8->w8"
+    },
+    {
+      "address": "0x008342F0",
+      "replacement": "0x52800FC9",
+      "description": "Menu input thunk 126 x8->w8"
+    },
+    {
+      "address": "0x008342F4",
+      "replacement": "0x97FFFE81",
+      "description": "Menu input thunk 126 x8->w8"
+    },
+    {
+      "address": "0x008342F8",
+      "replacement": "0xF9400BFE",
+      "description": "Menu input thunk 126 x8->w8"
+    },
+    {
+      "address": "0x008342FC",
+      "replacement": "0xF94007E9",
+      "description": "Menu input thunk 126 x8->w8"
+    },
+    {
+      "address": "0x00834300",
+      "replacement": "0x910083FF",
+      "description": "Menu input thunk 126 x8->w8"
+    },
+    {
+      "address": "0x00834304",
+      "replacement": "0xD65F03C0",
+      "description": "Menu input thunk 126 x8->w8"
+    },
+    {
+      "address": "0x00834308",
+      "replacement": "0xD10083FF",
+      "description": "Menu input thunk 128 x8->w8"
+    },
+    {
+      "address": "0x0083430C",
+      "replacement": "0xA90027E8",
+      "description": "Menu input thunk 128 x8->w8"
+    },
+    {
+      "address": "0x00834310",
+      "replacement": "0xF9000BFE",
+      "description": "Menu input thunk 128 x8->w8"
+    },
+    {
+      "address": "0x00834314",
+      "replacement": "0xAA0803E8",
+      "description": "Menu input thunk 128 x8->w8"
+    },
+    {
+      "address": "0x00834318",
+      "replacement": "0x52801009",
+      "description": "Menu input thunk 128 x8->w8"
+    },
+    {
+      "address": "0x0083431C",
+      "replacement": "0x97FFFE77",
+      "description": "Menu input thunk 128 x8->w8"
+    },
+    {
+      "address": "0x00834320",
+      "replacement": "0xF9400BFE",
+      "description": "Menu input thunk 128 x8->w8"
+    },
+    {
+      "address": "0x00834324",
+      "replacement": "0xF94007E9",
+      "description": "Menu input thunk 128 x8->w8"
+    },
+    {
+      "address": "0x00834328",
+      "replacement": "0x910083FF",
+      "description": "Menu input thunk 128 x8->w8"
+    },
+    {
+      "address": "0x0083432C",
+      "replacement": "0xD65F03C0",
+      "description": "Menu input thunk 128 x8->w8"
+    },
+    {
+      "address": "0x00834330",
+      "replacement": "0xF000E5E8",
+      "description": "Auto8 menu entry guard"
+    },
+    {
+      "address": "0x00834334",
+      "replacement": "0xF943FD08",
+      "description": "Auto8 menu entry guard"
+    },
+    {
+      "address": "0x00834338",
+      "replacement": "0xB40001E8",
+      "description": "Auto8 menu entry guard"
+    },
+    {
+      "address": "0x0083433C",
+      "replacement": "0xF9400108",
+      "description": "Auto8 menu entry guard"
+    },
+    {
+      "address": "0x00834340",
+      "replacement": "0xB40001A8",
+      "description": "Auto8 menu entry guard"
+    },
+    {
+      "address": "0x00834344",
+      "replacement": "0xF9404D08",
+      "description": "Auto8 menu entry guard"
+    },
+    {
+      "address": "0x00834348",
+      "replacement": "0xB4000168",
+      "description": "Auto8 menu entry guard"
+    },
+    {
+      "address": "0x0083434C",
+      "replacement": "0xF9400108",
+      "description": "Auto8 menu entry guard"
+    },
+    {
+      "address": "0x00834350",
+      "replacement": "0xB4000128",
+      "description": "Auto8 menu entry guard"
+    },
+    {
+      "address": "0x00834354",
+      "replacement": "0x39406108",
+      "description": "Auto8 menu entry guard"
+    },
+    {
+      "address": "0x00834358",
+      "replacement": "0x350000E8",
+      "description": "Auto8 menu entry guard"
+    },
+    {
+      "address": "0x0083435C",
+      "replacement": "0xF9404E68",
+      "description": "Auto8 menu entry guard"
+    },
+    {
+      "address": "0x00834360",
+      "replacement": "0xB40000A8",
+      "description": "Auto8 menu entry guard"
+    },
+    {
+      "address": "0x00834364",
+      "replacement": "0xB9401908",
+      "description": "Auto8 menu entry guard"
+    },
+    {
+      "address": "0x00834368",
+      "replacement": "0x7100111F",
+      "description": "Auto8 menu entry guard"
+    },
+    {
+      "address": "0x0083436C",
+      "replacement": "0x54000043",
+      "description": "Auto8 menu entry guard"
+    },
+    {
+      "address": "0x00834370",
+      "replacement": "0x17FA89FD",
+      "description": "Auto8 menu entry guard"
+    },
+    {
+      "address": "0x00834374",
+      "replacement": "0x9000E648",
+      "description": "Auto8 menu entry guard"
+    },
+    {
+      "address": "0x00834378",
+      "replacement": "0x17FA89C6",
+      "description": "Auto8 menu entry guard"
+    },
+    {
+      "address": "0x0083437C",
+      "replacement": "0x34000049",
+      "description": "If four-player mode: enable"
+    },
+    {
+      "address": "0x00834380",
+      "replacement": "0x17FA8AE6",
+      "description": "Already eight players: skip toggle"
+    },
+    {
+      "address": "0x00834384",
+      "replacement": "0x52800029",
+      "description": "Enable eight-player mode"
+    },
+    {
+      "address": "0x00834388",
+      "replacement": "0x39006109",
+      "description": "Store enabled eight-player flag"
+    },
+    {
+      "address": "0x0083438C",
+      "replacement": "0x17FA8A06",
+      "description": "Continue original controller reset path"
+    },
+    {
+      "address": "0x0083455C",
+      "replacement": "0x14000004",
+      "description": "No cascading paired-player disable"
+    },
+    {
+      "address": "0x00834B60",
+      "replacement": "0x52800101",
+      "description": "Connected profile slots: 8"
+    },
+    {
+      "address": "0x00834B84",
+      "replacement": "0x52800101",
+      "description": "Player profile slots: 8"
+    },
+    {
+      "address": "0x00834C04",
+      "replacement": "0x52800101",
+      "description": "Index map allocation: 8"
+    },
+    {
+      "address": "0x00834E94",
+      "replacement": "0x14000010",
+      "description": "No wrapping in profile availability test"
+    },
+    {
+      "address": "0x00835328",
+      "replacement": "0x14000004",
+      "description": "Use actual attached-device count when nonzero"
+    },
+    {
+      "address": "0x00838604",
+      "replacement": "0x97FFEE34",
+      "description": "Any-player PowerupTutorialScreen::Update action 113"
+    },
+    {
+      "address": "0x0083A2B8",
+      "replacement": "0x97FFE762",
+      "description": "Any-player PreGameSettingsCanvas::Update action 132"
+    },
+    {
+      "address": "0x0083A660",
+      "replacement": "0x97FFE682",
+      "description": "Any-player PreGameSettingsCanvas::Update action 131"
+    },
+    {
+      "address": "0x0088B928",
+      "replacement": "0x97FEA1DA",
+      "description": "Any-player ModifierColumn::Focus action 127"
+    },
+    {
+      "address": "0x0088D36C",
+      "replacement": "0x97FE9A94",
+      "description": "Any-player XMBModifierItem::UIUpdate action 120"
+    },
+    {
+      "address": "0x0088D76C",
+      "replacement": "0x97FE9A59",
+      "description": "Any-player XMBModifierItem::UIUpdate action 125"
+    },
+    {
+      "address": "0x0088D8F0",
+      "replacement": "0x97FE9A02",
+      "description": "Any-player XMBSliderIntermediateItem::Visible action 120"
+    },
+    {
+      "address": "0x0088DD8C",
+      "replacement": "0x97FE980C",
+      "description": "Any-player XMBSliderIntermediateItem::UIUpdate action 120"
+    },
+    {
+      "address": "0x00897374",
+      "replacement": "0x97FE72D8",
+      "description": "Any-player <WaitForInput>c__Iterator0::MoveNext action 113"
+    },
+    {
+      "address": "0x008975B0",
+      "replacement": "0x97FE729A",
+      "description": "Any-player <WaitForInput>c__Iterator0::MoveNext action 114"
+    },
+    {
+      "address": "0x0094968C",
+      "replacement": "0x97FBAAA6",
+      "description": "Any-player ButtonAndTextWithHold::RequiredInputGiven action 115"
+    },
+    {
+      "address": "0x009496A0",
+      "replacement": "0x97FBAAAB",
+      "description": "Any-player ButtonAndTextWithHold::RequiredInputGiven action 139"
+    },
+    {
+      "address": "0x009496B4",
+      "replacement": "0x97FBAAB0",
+      "description": "Any-player ButtonAndTextWithHold::RequiredInputGiven action 137"
+    },
+    {
+      "address": "0x009496C8",
+      "replacement": "0x97FBAAB5",
+      "description": "Any-player ButtonAndTextWithHold::RequiredInputGiven action 138"
+    },
+    {
+      "address": "0x009599F4",
+      "replacement": "0xD503201F",
+      "description": "All eight slots eligible for independent assignment"
+    },
+    {
+      "address": "0x0095B398",
+      "replacement": "0x97FB638B",
+      "description": "Any-player CrossInputModule::Update action 109"
+    },
+    {
+      "address": "0x0095B3D8",
+      "replacement": "0x97FB6385",
+      "description": "Any-player CrossInputModule::Update action 110"
+    },
+    {
+      "address": "0x0095B418",
+      "replacement": "0x97FB637F",
+      "description": "Any-player CrossInputModule::Update action 111"
+    },
+    {
+      "address": "0x0095B458",
+      "replacement": "0x97FB6379",
+      "description": "Any-player CrossInputModule::Update action 112"
+    },
+    {
+      "address": "0x009B54F0",
+      "replacement": "0x97F9FA79",
+      "description": "Any-player EndMatchScreen::Update action 113"
+    },
+    {
+      "address": "0x009B5548",
+      "replacement": "0x97F9FB47",
+      "description": "Any-player EndMatchScreen::Update action 146"
+    },
+    {
+      "address": "0x009B5F90",
+      "replacement": "0x97F9F7D1",
+      "description": "Any-player EndTrialScreen::Update action 113"
+    },
+    {
+      "address": "0x00AD9974",
+      "replacement": "0x97F569A9",
+      "description": "Any-player VotingCanvas::Cancelled action 114"
+    },
+    {
+      "address": "0x00AD9A08",
+      "replacement": "0x97F56A21",
+      "description": "Any-player VotingCanvas::Refreshed action 143"
+    },
+    {
+      "address": "0x00ADC098",
+      "replacement": "0x97F55FE0",
+      "description": "Any-player <Display>c__Iterator0::MoveNext action 114"
+    },
+    {
+      "address": "0x00ADC100",
+      "replacement": "0x97F56063",
+      "description": "Any-player <Display>c__Iterator0::MoveNext action 143"
+    },
+    {
+      "address": "0x00ADC184",
+      "replacement": "0x97F56042",
+      "description": "Any-player <Display>c__Iterator0::MoveNext action 143"
+    },
+    {
+      "address": "0x00ADCB10",
+      "replacement": "0x97F55D42",
+      "description": "Any-player <Display>c__Iterator0::MoveNext action 114"
+    },
+    {
+      "address": "0x00ADCB78",
+      "replacement": "0x97F55DC5",
+      "description": "Any-player <Display>c__Iterator0::MoveNext action 143"
+    },
+    {
+      "address": "0x00ADCBFC",
+      "replacement": "0x97F55DA4",
+      "description": "Any-player <Display>c__Iterator0::MoveNext action 143"
+    },
+    {
+      "address": "0x00B61C58",
+      "replacement": "0x97F348D2",
+      "description": "Any-player XMBRow::Update action 124"
+    },
+    {
+      "address": "0x00B61CF0",
+      "replacement": "0x97F3493F",
+      "description": "Any-player XMBRow::Update action 110"
+    },
+    {
+      "address": "0x00B621DC",
+      "replacement": "0x97F347FA",
+      "description": "Any-player XMBRow::Update action 109"
+    },
+    {
+      "address": "0x00B6234C",
+      "replacement": "0x97F347B2",
+      "description": "Any-player XMBRow::Update action 111"
+    },
+    {
+      "address": "0x00B6243C",
+      "replacement": "0x97F34780",
+      "description": "Any-player XMBRow::Update action 112"
+    },
+    {
+      "address": "0x00B624AC",
+      "replacement": "0x97F34782",
+      "description": "Any-player XMBRow::Update action 117"
+    },
+    {
+      "address": "0x00B624EC",
+      "replacement": "0x97F34670",
+      "description": "Any-player XMBRow::Update action 118"
+    },
+    {
+      "address": "0x00B62658",
+      "replacement": "0x97F34722",
+      "description": "Any-player XMBRow::Update action 126"
+    },
+    {
+      "address": "0x00B62688",
+      "replacement": "0x97F34720",
+      "description": "Any-player XMBRow::Update action 128"
+    },
+    {
+      "address": "0x00B626C0",
+      "replacement": "0x97F34642",
+      "description": "Any-player XMBRow::Update action 119"
+    },
+    {
+      "address": "0x00B62810",
+      "replacement": "0x97F34602",
+      "description": "Any-player XMBRow::Back action 114"
+    },
+    {
+      "address": "0x00B62B90",
+      "replacement": "0x97F34597",
+      "description": "Any-player XMBRow::Right action 110"
+    },
+    {
+      "address": "0x00B62DA0",
+      "replacement": "0x97F34509",
+      "description": "Any-player XMBRow::Left action 109"
+    },
+    {
+      "address": "0x00B62FB0",
+      "replacement": "0x97F34499",
+      "description": "Any-player XMBRow::Up action 111"
+    },
+    {
+      "address": "0x00B630B4",
+      "replacement": "0x97F34462",
+      "description": "Any-player XMBRow::Down action 112"
+    },
+    {
+      "address": "0x00B63570",
+      "replacement": "0x97F342D8",
+      "description": "Any-player XMBRow::SettingsShortCut action 125"
+    },
+    {
+      "address": "0x00B66518",
+      "replacement": "0x97F3366F",
+      "description": "Any-player XMBRow::Select action 113"
+    },
+    {
+      "address": "0x00B66608",
+      "replacement": "0x97F3368E",
+      "description": "Any-player XMBRow::Save action 132"
+    }
+  ]
+}
