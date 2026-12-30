@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/branding/8pm-logo-dark.svg" alt="8PM" width="420">
+</p>
+
 # 8PM Party Golf
 
 **v0.4 — experimental, eight-player gameplay confirmed by the developer.**
