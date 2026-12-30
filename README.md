@@ -39,3 +39,9 @@ Output: `dist/8PM-Party-Golf-v0.4.zip`. Only the latest patch is maintained here
 ## Rollback
 
 Close the game and disable or remove this mod folder. Restore your backed-up emulator configuration only if you changed it. No original game file or save is overwritten.
+
+## License and attribution
+
+The copyrightable project-authored software contributions are offered under [GPL-3.0-only](LICENSE). Third-party materials retain their own terms. See [NOTICE](NOTICE), [third-party notices](THIRD_PARTY_NOTICES.md), [asset provenance](ASSET_PROVENANCE.md), [project identity](TRADEMARKS.md), and [contribution guidance](CONTRIBUTING.md). This license does not grant rights to the games, their assets, third-party trademarks or material the project does not own. See the [family licensing policy](https://github.com/The-Power-0/The-Power-0/blob/main/LICENSING.md).
+
+Future install ZIPs include the license and provenance notices plus the editable patch source under `source/`. Existing version tags and previously published files remain unchanged.
