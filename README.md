@@ -1,51 +1,58 @@
-<p align="center">
-  <img src="assets/branding/8pm-logo-dark.svg" alt="8PM" width="420">
-</p>
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/The-Power-0/The-Power-0.github.io/main/assets/8pm.svg" alt="8PM" width="300" />
 
 # 8PM Party Golf
 
-**v0.4 — experimental, eight-player gameplay confirmed by the developer.**
+**Eight players. One round.**
 
-Play Party Golf with eight independent left Joy-Con controllers in Ryubing, including virtual controllers driven by phones through QR Controller. The mod automatically activates the game's eight-player mode and lets any connected player navigate shared menus, without requiring a different emulator input profile from 8PM SMBR2.
+Local eight-controller mod with automatic 8P selection and shared menu control.
 
-## Install
+[![Releases: Experimental](https://img.shields.io/badge/Releases-Experimental-F13E51?style=for-the-badge&logo=github&logoColor=white)](https://github.com/The-Power-0/8PM-Party-Golf/releases)
+[![Platform: Ryubing](https://img.shields.io/badge/Platform-Ryubing-30303B?style=for-the-badge)](https://the-power-0.github.io/projects/8pm-party-golf/)
+[![Docs: Setup & Reference](https://img.shields.io/badge/Docs-Setup%20%26%20Reference-F13E51?style=for-the-badge)](https://the-power-0.github.io/projects/8pm-party-golf/)
+[![License: GPL-3.0-only](https://img.shields.io/badge/License-GPL--3.0--only-506B84?style=for-the-badge)](LICENSE)
 
-1. Download the latest release ZIP and extract it.
-2. Close the game. Right-click Party Golf in Ryubing and select **Open Mods Directory**.
-3. Disable older Auto8 mods. Copy the `Party Golf Auto8 Joy-Con` folder into the mods directory with its `exefs` subfolder intact.
-4. Follow [CONTROLLER-MAPPING.md](CONTROLLER-MAPPING.md); use eight distinct Joy-Con Left devices, docked mode.
-5. Load the included Party Golf HTML in QR Controller and launch the game. The eight-player toggle should run automatically when the menu initializes.
+[Documentation](https://the-power-0.github.io/projects/8pm-party-golf/) · [Release information](https://github.com/The-Power-0/8PM-Party-Golf/releases) · [Integrations](https://the-power-0.github.io/integrations/) · [Issues](https://github.com/The-Power-0/8PM-Party-Golf/issues)
 
-The stick aims, Cross shoots/selects, Circle backs out, and the other face buttons retain their game actions. SL/SR and Minus are available.
+</div>
 
-## Compatibility
+---
 
-The IPS is specific to main NSO build ID `EC24DE9830E0AA4C81A70CC62A8FF0F100000000000000000000000000000000`. Do not rename the patch for a different build. No original game files or personal emulator config are included. Use a legally obtained copy of the game. Unofficial, not affiliated with the game's developers.
+## Features
 
-## Implementation and progress
+- **Eight independent Joy-Con Left devices.**
+- **Automatic native eight-player toggle.**
+- **Shared menu navigation.**
+- **Same controller mapping as 8PM SMBR2.**
 
-- Expanded controller/profile/state arrays, device registration and lookup to eight independent entries.
-- Enabled individual left Joy-Con style and remapped directional face buttons to native actions.
-- Routed shared menu actions from all eight players while keeping gameplay input indexed per player.
-- v0.4 invokes the game's native eight-player toggle once when menus are ready, after its settings initializer resets the player count. It avoids flipping back to four and skips the toggle confirmation popup.
-- Developer playtest: auto eight-player mode worked, a game started, and all eight players were individually controllable. Complete rounds, rematches and every ruleset have not been independently verified.
+## Get started
 
-## Source and reproducible build
+**Documented release:** [v0.4](https://github.com/The-Power-0/8PM-Party-Golf/releases/tag/v0.4). Install the mod ZIP in Ryubing for your own compatible game copy and use eight separate Joy-Con Left device assignments. Eight individually controlled players were confirmed; full round lifecycle and rulesets remain unverified.
 
-`patch.json` is the annotated replacement-word source for the latest IPS (524 records). Addresses are main NSO-relative; the patch writer adds the 0x100 file offset. `build.py` emits the original byte-identical IPS and install ZIP using Python 3's standard library. The SHA-256 is checked during build. The QR layout source is `qr-controller.html`.
+See [CONTROLLER-MAPPING.md](CONTROLLER-MAPPING.md) and [8PM SMBR2](https://github.com/The-Power-0/8PM-SMBR2) for the shared input setup.
 
-```sh
-python build.py
-```
+Eight-player gameplay confirmed by the developer; not all rulesets, rematches or round-lifecycle scenarios have been tested.
 
-Output: `dist/8PM-Party-Golf-v0.4.zip`. Only the latest patch is maintained here; earlier experiments are not shipped.
+## Documentation
 
-## Rollback
+| Where to go | What's there |
+| --- | --- |
+| **[8PM Party Golf guide](https://the-power-0.github.io/projects/8pm-party-golf/)** | Installation, configuration, compatibility, technical reference and troubleshooting |
+| [Documentation source](https://github.com/The-Power-0/The-Power-0.github.io/blob/main/projects/8pm-party-golf.md) | Version-controlled Markdown reference, also available if Pages is temporarily offline |
+| [Integrations & workflows](https://the-power-0.github.io/integrations/) | How The Power and 8PM projects fit together |
+| [GitHub Releases](https://github.com/The-Power-0/8PM-Party-Golf/releases) | Current release notes, downloads and checksums when supplied |
 
-Close the game and disable or remove this mod folder. Restore your backed-up emulator configuration only if you changed it. No original game file or save is overwritten.
+## Credits & license
 
-## License and attribution
+Unofficial fan mod. No original game files or personal emulator configurations included. See [License](LICENSE) and the project-specific attribution in the [documentation](https://the-power-0.github.io/projects/8pm-party-golf/).
 
-The copyrightable project-authored software contributions are offered under [GPL-3.0-only](LICENSE). Third-party materials retain their own terms. See [NOTICE](NOTICE), [third-party notices](THIRD_PARTY_NOTICES.md), [asset provenance](ASSET_PROVENANCE.md), [project identity](TRADEMARKS.md), and [contribution guidance](CONTRIBUTING.md). This license does not grant rights to the games, their assets, third-party trademarks or material the project does not own. See the [family licensing policy](https://github.com/The-Power-0/The-Power-0/blob/main/LICENSING.md).
+---
 
-Future install ZIPs include the license and provenance notices plus the editable patch source under `source/`. Existing version tags and previously published files remain unchanged.
+<div align="center">
+
+**8PM Party Golf** · 8PM Local Multiplayer
+
+[All projects](https://the-power-0.github.io/) · [Source & issues](https://github.com/The-Power-0/8PM-Party-Golf)
+
+</div>
